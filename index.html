@@ -79,6 +79,8 @@
     p:last-child { margin-bottom: 0; }
     a { color: #a32027; text-underline-offset: 0.15em; }
     a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+      .notice { padding: 1rem; border-left: 4px solid #a32027; background: #fff4f3; }
+    @media print {body,.page-scroll {position:static;overflow:visible;background:white} body::before{display:none} main{box-shadow:none;padding:0} header,.subtitle,h1{color:black;text-shadow:none} h2{break-after:avoid}}
   </style>
 </head>
 <body>
@@ -90,41 +92,47 @@
       </h1>
     </header>
     <main aria-labelledby="datenschutzerklärung-für-sportsreplay">
-      <h2 id="verantwortlicher-und-kontakt">1. Angaben zum Anbieter</h2>
+      <h2 id="verantwortlicher-und-kontakt">1. Verantwortlicher und Kontakt</h2>
+      <p>Ich bin für diese Website und die Bearbeitung deiner Anfragen verantwortlich.</p>
       <p>Florian Hagemeister<br>
         Bei den Kappen 20<br>
         99094 Erfurt, Deutschland<br>
         E-Mail: <a href="mailto:florian.hagemeister@t-online.de">florian.hagemeister@t-online.de</a></p>
-      <h2 id="sportsreplay-auf-deinem-gerät">2. Allgemeine Datenverarbeitung</h2>
-      <p>SportsReplay funktioniert ohne Konto, Werbung und Tracking. Videos und die optionale Bewegungsanalyse werden auf dem Gerät verarbeitet. SportsReplay sendet keine Aufnahmen oder Analyseergebnisse an Server des Anbieters. Analyseergebnisse können nach einem Neustart lokal erhalten bleiben. Bei vollem Zwischenspeicher löscht die App ältere Ergebnisse.</p>
+      <h2 id="sportsreplay-auf-deinem-gerät">2. Videos und Bewegungsanalyse</h2>
+      <p>SportsReplay funktioniert ohne Konto, Werbung und Tracking. Die App verarbeitet Videos lokal und übermittelt mir weder Videos noch Analyseergebnisse.</p>
+      <p>Die optionale Analyse erkennt Körperpunkte und zeigt Gelenkwinkel an. Sie dient weder der Identifizierung noch dem KI-Training. Bei der Live-Analyse wertet sie das pausierte Bild aus. Bei importierten Videos speichert sie Körperpunkte vorübergehend auf deinem Gerät.</p>
       <h2 id="zugriff-auf-gerätefunktionen">3. Zugriff auf Gerätefunktionen</h2>
-      <p>Für Livebild und Replay nutzt SportsReplay die Kamera, für den Import die Systemauswahl, für den Export Fotos und für die Geräteverbindung Wi-Fi Aware. Gerätename, Kennung und letzte Verbindung speichert die App lokal. Für unbedingt erforderliche Gerätezugriffe und lokale Speicherung bei gewählten Funktionen gilt § 25 Abs. 2 Nr. 2 TDDDG. Berechtigungen kannst du in den Systemeinstellungen entziehen.</p>
-      <h2 id="berechtigungen-und-löschung">4. Speicherung und Löschung von Videos</h2>
-      <p>Die App puffert 1 bis 15 Minuten Video ohne Ton. Ältere Aufnahmen löscht sie automatisch, bei Export oder Übertragung gegebenenfalls später. Verbliebene Replay-Dateien räumt sie beim nächsten Start auf. Importkopien werden beim Schließen oder Wechseln des Videos gelöscht. Lokale App-Daten entfernst du mit „App löschen“, exportierte Clips in Fotos. Geteilte Kopien verwaltest du an ihrem Speicherort.</p>
+      <p>Für Livebild und Replay nutzt SportsReplay die Kamera, für den Import die Systemauswahl, für den Export Fotos und für die Geräteverbindung Wi-Fi Aware. Berechtigungen kannst du in den Systemeinstellungen entziehen.</p>
+      <p>Für unbedingt erforderliche Gerätezugriffe und lokale Speicherung bei gewählten Funktionen gilt § 25 Abs. 2 Nr. 2 TDDDG.</p>
+      <h2 id="berechtigungen-und-löschung">4. Speicherung und Löschung</h2>
+      <p>SportsReplay nimmt keinen Mikrofonton auf. Kamera und Hauptgerät puffern 1 bis 15 Minuten Video. Ältere Aufnahmen löscht die App automatisch, bei Export oder Übertragung gegebenenfalls später. Verbliebene Replay- und temporäre Dateien entfernt sie beim nächsten Start.</p>
+      <p>Beim Schließen oder Wechseln eines importierten Videos löscht die App die temporäre Videokopie und die zugehörigen Analyseergebnisse. Verbliebene Daten, etwa nach einem Absturz, entfernt sie beim nächsten App-Start. Das Original bleibt erhalten. Je nach Einstellungen lädt das System Videos aus deiner Cloud und synchronisiert Exporte über iCloud-Fotos.</p>
+      <p>Das reguläre iCloud-Gerätebackup schließt Replay-Dateien, temporäre Videokopien und zwischengespeicherte Körperpunkte aus. Einstellungen und Gerätedaten können enthalten sein.</p>
+      <p>Lokale App-Daten entfernst du mit „App löschen“, exportierte Clips in Fotos. Geteilte Kopien verwaltest du an ihrem Speicherort.</p>
       <h2 id="abonnements-und-in-app-käufe">5. Abonnements und In-App-Käufe</h2>
-      <p>Kommt bald</p>
-      <h2 id="weitergabe-von-daten-an-dritte">6. Weitergabe von Daten an Dritte</h2>
-      <p>Bei Kamerafreigabe können gekoppelte Geräte in der Nähe das Livebild empfangen und Aufnahmen aus dem Sendemodus abrufen und puffern. Dazu zählen auch noch gepufferte Aufnahmen aus früheren Freigaben. Das System kann ausgewählte Videos aus deinem Cloudspeicher abrufen und Exporte über iCloud-Fotos synchronisieren, wenn die Funktion aktiviert ist.</p>
-      <h2 id="rechtsgrundlagen-der-datenverarbeitung">7. Rechtsgrundlagen der Datenverarbeitung</h2>
-      <p>Für Anfragen zur Vertragserfüllung oder vorvertragliche Maßnahmen auf deine Anfrage gilt Art. 6 Abs. 1 Buchst. b DSGVO. Für sonstige Anfragen sowie für Bereitstellung und sicheren Betrieb der Webseite gilt Art. 6 Abs. 1 Buchst. f DSGVO. Unser berechtigtes Interesse liegt in der Beantwortung von Anfragen und im sicheren Betrieb der Seite.</p>
-      <h2 id="deine-rechte">8. Rechte der betroffenen Personen</h2>
-      <p>Du hast insbesondere folgende Rechte nach der DSGVO:</p>
-      <ul>
-        <li>Auskunft (Art. 15 DSGVO)</li>
-        <li>Berichtigung (Art. 16 DSGVO)</li>
-        <li>Löschung (Art. 17 DSGVO)</li>
-        <li>Einschränkung der Verarbeitung (Art. 18 DSGVO)</li>
-        <li>Datenübertragbarkeit (Art. 20 DSGVO)</li>
-        <li>Widerruf erteilter Einwilligungen (Art. 7 Abs. 3 DSGVO)</li>
-        <li>Widerspruch gegen Verarbeitungen nach Art. 21 DSGVO</li>
-      </ul>
-      <p>Zur Ausübung deiner Rechte genügt eine formlose E-Mail an <a href="mailto:florian.hagemeister@t-online.de">florian.hagemeister@t-online.de</a>. Außerdem hast du das Recht auf Beschwerde bei einer Datenschutz-Aufsichtsbehörde (Art. 77 DSGVO).</p>
+      <p>Diese Version bietet keine Abonnements oder In-App-Käufe an. Für den Download gilt Apples <a href="https://www.apple.com/de/legal/privacy/de-ww/">Datenschutzerklärung</a>.</p>
+      <h2 id="weitergabe-von-daten-an-dritte">6. Kamerafreigabe</h2>
+      <p>Während der Freigabe können mehrere gekoppelte Hauptgeräte in der Nähe ohne erneute Bestätigung Livebilder empfangen, Videos nachladen und exportieren. Wi-Fi Aware authentifiziert die Geräte und verschlüsselt die direkte WLAN-Verbindung.</p>
+      <p><strong>Externe Kamera.</strong> Bis „Verbinden“ läuft nur die Vorschau. Auch später verbundene Geräte können gepufferte Aufnahmen ab Beginn dieser Freigabe abrufen. Die rote Stopptaste beendet die Freigabe.</p>
+      <p><strong>Live-Analyse.</strong> „Senden“ startet die Freigabe, „Empfangen“ beendet sie. <strong>Hier können Hauptgeräte auch gepufferte Aufnahmen aus früheren Sendephasen abrufen.</strong></p>
+      <p>Bei einem Verbindungsabbruch bleibt die Freigabe aktiv. Die Kamera puffert weiter, die Geräte können sich automatisch wieder verbinden. Bereits empfangene Videos bleiben nach Freigabeende gemäß Abschnitt 4 gespeichert. Kopplungen entfernst du in den Systemeinstellungen.</p>
+      <p>Zur Steuerung tauschen die Geräte auch Namen, Kennungen, Kameraeinstellungen, Akku- und Temperaturstatus aus. Zum Wiedererkennen und Sortieren speichert die App Gerätename, Typ, Kennung und letzte Verbindungszeit lokal, bis du die App löschst.</p>
+      <h2 id="rechtsgrundlagen-der-datenverarbeitung">7. Rechtsgrundlagen für Anfragen und Website</h2>
+      <p>Für Vertragsfragen und vorvertragliche Schritte auf deine Anfrage gilt Art. 6 Abs. 1 Buchst. b DSGVO. Sonstige Anfragen und den Websitebetrieb stütze ich auf Art. 6 Abs. 1 Buchst. f DSGVO. Meine berechtigten Interessen sind, dir zu helfen, Fehler zu beheben und diese Seite sicher anzubieten.</p>
+      <h2 id="deine-rechte">8. Deine Rechte</h2>
+      <p>Unter den gesetzlichen Voraussetzungen kannst du über den Kontakt in Abschnitt 1 Auskunft, Berichtigung, Löschung, Einschränkung und Datenübertragbarkeit verlangen (Art. 15–18, 20 DSGVO). Du kannst dich bei einer Datenschutzaufsichtsbehörde beschweren (Art. 77 DSGVO).</p>
+      <p>Du kannst Einwilligungen jederzeit widerrufen. Die Rechtmäßigkeit der bisherigen Verarbeitung bleibt unberührt (Art. 7 Abs. 3 DSGVO).</p>
+      <p class="notice"><strong>Widerspruchsrecht (Art. 21 DSGVO)</strong><br>Beruht die Verarbeitung auf berechtigten Interessen, kannst du ihr jederzeit aus Gründen widersprechen, die sich aus deiner besonderen Situation ergeben. Eine E-Mail genügt.</p>
+      <p>Rein lokale Videos und Analyseergebnisse kann ich weder einsehen noch herausgeben oder löschen. Wende dich an die aufnehmende Person oder Einrichtung.</p>
       <h2 id="einsatz-in-schulen-und-sportvereinen">9. Einsatz in Schulen und Sportvereinen</h2>
       <p>Entscheidet eine Schule oder ein Verein über Zweck und Einsatz der Aufnahmen, ist die Einrichtung dafür verantwortlich. Sie klärt die Rechtsgrundlage, informiert die gefilmten Personen und regelt Zugriff und Löschung, auch bei Aufnahmen Minderjähriger.</p>
-      <h2 id="aufruf-dieser-webseite">10. Weitere Datenverarbeitungen</h2>
-      <p>Das lokale Verbindungsprotokoll umfasst die letzten 40 Meldungen zur Fehlersuche, kann Gerätekennungen und Verbindungsdaten enthalten und lässt sich ausschließlich manuell teilen.</p>
-      <p>Die Kontaktaufnahme per E-Mail ist freiwillig. Zur Beantwortung deiner Anfrage verarbeiten wir deine E-Mail-Adresse, deine Nachricht und mitgesendete Dateien. Für Empfang und Versand nutzen wir Telekom Mail (Telekom Deutschland GmbH). Angaben zu möglichen Drittlandzugriffen und den dafür vorgesehenen Garantien findest du in den <a href="https://www.telekom.de/datenschutzhinweise/download/041.pdf">Datenschutzhinweisen der Telekom</a>. Wir löschen Support-E-Mails samt Anhängen, sobald wir sie für die Bearbeitung und Rückfragen nicht mehr benötigen, spätestens drei Monate nach Abschluss der Bearbeitung. Gesetzliche Aufbewahrungspflichten bleiben unberührt.</p>
-      <p>GitHub hostet diese Seite und speichert IP-Adressen für Sicherheitszwecke. Die Speicherdauer richtet sich nach Zweck und gesetzlichen Pflichten. Diese Daten können auch in den USA verarbeitet werden. GitHub nennt das EU-US Data Privacy Framework und EU-Standardvertragsklauseln. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Datenschutzerklärung von GitHub</a></p>
+      <p>Prüft vor Gruppenwechseln Kopplungen und Puffer auf allen Geräten, besonders bei der Live-Analyse (Abschnitt 6).</p>
+      <h2 id="aufruf-dieser-webseite">10. Diagnose, E-Mail und Website</h2>
+      <p><strong>Fehlersuche.</strong> Die App hält die letzten 40 Verbindungsmeldungen mit Zeitangaben, möglichen Gerätekennungen und Fehlern im Arbeitsspeicher. Du kannst sie manuell teilen. Auch das Betriebssystem protokolliert Meldungen und bestimmt deren Speicherdauer.</p>
+      <p><strong>E-Mail.</strong> Anfragen sind freiwillig. Für eine Antwort brauche ich deine Adresse. Nachricht, Adresse und Anhänge verarbeite ich über Telekom Mail (Telekom Deutschland GmbH). Die <a href="https://www.telekom.de/datenschutzhinweise/download/041.pdf">Telekom</a> nennt mögliche Supportzugriffe aus den USA und verweist auf EU-Angemessenheitsbeschlüsse oder geeignete Garantien.</p>
+      <p>Support-E-Mails samt Anhängen lösche ich, sobald Rückfragen geklärt sind, spätestens drei Monate nach Abschluss der Bearbeitung. Gesetzlich aufzubewahrende Unterlagen bleiben bis zum Fristablauf gespeichert (Art. 6 Abs. 1 Buchst. c DSGVO).</p>
+      <p><strong>Website.</strong> GitHub Pages (je nach Zuständigkeit GitHub B.V. oder GitHub, Inc.) benötigt deine IP-Adresse zum Seitenabruf und speichert sie zu Sicherheitszwecken. Die Dauer hängt vom Zweck und gesetzlichen Pflichten ab. Für mögliche US-Übermittlungen nennt GitHub den EU-Angemessenheitsbeschluss zum EU-US Data Privacy Framework und EU-Standardvertragsklauseln. Die <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub-Datenschutzerklärung</a> enthält Details und Kontaktmöglichkeiten. Kopien der Garantien kannst du auch bei mir anfragen.</p>
+      <p><small>Stand 27. Dezember 2026</small></p>
     </main>
   </div>
 </body>
